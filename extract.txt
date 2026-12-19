@@ -1,0 +1,7 @@
+# Reproducible Extraction Summary
+# assignment_id: 0b7254f257c2229648492410
+# strategy: tooltip_png_digit_extraction
+1. Authenticate via isolated browser session and monitor Question 2 status.
+2. Discover and validate the authorised chart URL from Question 2.
+3. Extract exact assignment_id and date-to-revenue integer pairs via deterministic inspection.
+4. Validate date completeness, integer types, and secret redaction before commit.
